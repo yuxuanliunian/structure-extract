@@ -1,0 +1,2215 @@
+{
+  "source_file": "Chengqing Ning.Southern University of Science and Technology.EJMC.2023.pdf",
+  "source_type": "literature",
+  "source_confidence": "high",
+  "source_evidence": [
+    {
+      "page": 1,
+      "keyword": "Journal of / DOI",
+      "kind": "literature"
+    },
+    {
+      "page": 1,
+      "keyword": "10.1016/j.ejmech.2023.115687",
+      "kind": "literature"
+    },
+    {
+      "page": 3,
+      "keyword": "Corresponding author",
+      "kind": "literature"
+    }
+  ],
+  "tables": [
+    {
+      "page": "6-7",
+      "table_id": "Table 1",
+      "kind": "text",
+      "method": "CCK8 法",
+      "target": "K562 / MV-4-11 / HCT116",
+      "unit": "IC50 (nM)"
+    },
+    {
+      "page": "9-11",
+      "table_id": "Table 2",
+      "kind": "text",
+      "method": "CCK8 法",
+      "target": "K562 / MV-4-11 / HCT116",
+      "unit": "IC50 (nM)"
+    },
+    {
+      "page": "11-12",
+      "table_id": "Table 3",
+      "kind": "text",
+      "method": "CCK8 法",
+      "target": "THP-1 (FLT3 WT) / MV-4-11 (FLT3-ITD) / 选择性倍数",
+      "unit": "IC50 (nM)"
+    },
+    {
+      "page": "13",
+      "table_id": "Table 4",
+      "kind": "text",
+      "method": "酶活 + 荧光法微管聚合",
+      "target": "Abl1 / FLT3 / TPI",
+      "unit": "IC50 (nM), TPI (μM)"
+    },
+    {
+      "page": "14",
+      "table_id": "Table 5",
+      "kind": "text",
+      "method": "CCK8 法",
+      "target": "8g 对 10 株细胞系",
+      "unit": "IC50 (nM)"
+    },
+    {
+      "page": "18-19",
+      "table_id": "Table 6",
+      "kind": "text",
+      "method": "LC-MS/MS 药代",
+      "target": "8g IV/Oral 药代参数",
+      "unit": "PK"
+    }
+  ],
+  "extraction_mode": "实验命名→OPSIN→HRMS校验 + 文本表格逐行核对",
+  "total_pages": 50,
+  "evidence_images": [],
+  "compounds": [
+    {
+      "compound_id": "8a",
+      "name": "3-(3-(3,4,5-trimethoxyphenyl)-1H-pyrazolo[3,4-b]pyridin-5-yl)phenol",
+      "smiles": "COC1=C(OC)C(OC)=CC(C2=NNC3=C2C=C(C2=CC=CC(O)=C2)C=N3)=C1",
+      "formula": "C21H19N3O4",
+      "activity": {
+        "表1 K562 IC50(nM)": "0.276±0.065",
+        "表1 MV-4-11 IC50(nM)": "9.646±1.067",
+        "表1 HCT116 IC50(nM)": "0.088±0.048",
+        "表3 THP-1 IC50(nM)": "115.267±8.550",
+        "表3 MV-4-11 IC50(nM)": "9.646±1.067",
+        "表3 选择性倍数": "11.9",
+        "表4 Abl1 IC50(nM)": "24.5±4.0",
+        "表4 FLT3 IC50(nM)": "22.4±12.6",
+        "表4 TPI(μM)": "3.43"
+      },
+      "activity_unit": "nM (TPI: μM)",
+      "target": "K562/MV-4-11/HCT116/THP-1; Abl1/FLT3; 微管聚合",
+      "condition": "CCK8 法；荧光法微管聚合；激酶酶活",
+      "table_id": "表1-表4",
+      "evidence_page": "p6-7;p11-12;p13",
+      "status": "有活性",
+      "note": "HRMS [M+H]+ 378.1454，计算 378.1448（Δ-0.0006）；本发明终产物"
+    },
+    {
+      "compound_id": "8b",
+      "name": "4-(3-(3,4,5-trimethoxyphenyl)-1H-pyrazolo[3,4-b]pyridin-5-yl)phenol",
+      "smiles": "COC1=C(OC)C(OC)=CC(C2=NNC3=C2C=C(C2=CC=C(O)C=C2)C=N3)=C1",
+      "formula": "C21H19N3O4",
+      "activity": {
+        "表1 K562 IC50(nM)": "NT",
+        "表1 MV-4-11 IC50(nM)": "2782±17.692",
+        "表1 HCT116 IC50(nM)": "234.500±42.144"
+      },
+      "activity_unit": "nM (TPI: μM)",
+      "target": "K562/MV-4-11/HCT116/THP-1; Abl1/FLT3; 微管聚合",
+      "condition": "CCK8 法；荧光法微管聚合；激酶酶活",
+      "table_id": "表1-表4",
+      "evidence_page": "p6-7",
+      "status": "有活性",
+      "note": "HRMS [M+H]+ 378.1454，计算 378.1448（Δ-0.0006）；本发明终产物"
+    },
+    {
+      "compound_id": "8c",
+      "name": "2-(3-(3,4,5-trimethoxyphenyl)-1H-pyrazolo[3,4-b]pyridin-5-yl)phenol",
+      "smiles": "COC1=C(OC)C(OC)=CC(C2=NNC3=C2C=C(C2=CC=CC=C2O)C=N3)=C1",
+      "formula": "C21H19N3O4",
+      "activity": {
+        "表1 K562 IC50(nM)": "21.317±1.010",
+        "表1 MV-4-11 IC50(nM)": "40.605±15.776",
+        "表1 HCT116 IC50(nM)": "64.790±12.572"
+      },
+      "activity_unit": "nM (TPI: μM)",
+      "target": "K562/MV-4-11/HCT116/THP-1; Abl1/FLT3; 微管聚合",
+      "condition": "CCK8 法；荧光法微管聚合；激酶酶活",
+      "table_id": "表1-表4",
+      "evidence_page": "p6-7",
+      "status": "有活性",
+      "note": "HRMS [M+H]+ 378.1454，计算 378.1448（Δ-0.0006）；本发明终产物"
+    },
+    {
+      "compound_id": "8d",
+      "name": "5-(3-(3,4,5-trimethoxyphenyl)-1H-pyrazolo[3,4-b]pyridin-5-yl)pyridin-2-amine",
+      "smiles": "COC1=C(OC)C(OC)=CC(C2=NNC3=C2C=C(C2=CN=C(N)C=C2)C=N3)=C1",
+      "formula": "C20H19N5O3",
+      "activity": {
+        "表1 K562 IC50(nM)": "0.298±0.036",
+        "表1 MV-4-11 IC50(nM)": "30.033±2.455",
+        "表1 HCT116 IC50(nM)": "40.907±4.268",
+        "表3 THP-1 IC50(nM)": "92.070±14.059",
+        "表3 MV-4-11 IC50(nM)": "30.033±2.455",
+        "表3 选择性倍数": "3.1",
+        "表4 Abl1 IC50(nM)": "38.3±2.8",
+        "表4 FLT3 IC50(nM)": "23.6±5.7",
+        "表4 TPI(μM)": "2.16±0.32"
+      },
+      "activity_unit": "nM (TPI: μM)",
+      "target": "K562/MV-4-11/HCT116/THP-1; Abl1/FLT3; 微管聚合",
+      "condition": "CCK8 法；荧光法微管聚合；激酶酶活",
+      "table_id": "表1-表4",
+      "evidence_page": "p6-7;p11-12;p13",
+      "status": "有活性",
+      "note": "HRMS [M+H]+ 378.1566，计算 378.1561（Δ-0.0005）；本发明终产物"
+    },
+    {
+      "compound_id": "8e",
+      "name": "4-(3-(3,4,5-trimethoxyphenyl)-1H-pyrazolo[3,4-b]pyridin-5-yl)pyridin-2-amine",
+      "smiles": "COC1=C(OC)C(OC)=CC(C2=NNC3=C2C=C(C2=CC(N)=NC=C2)C=N3)=C1",
+      "formula": "C20H19N5O3",
+      "activity": {
+        "表1 K562 IC50(nM)": "NT",
+        "表1 MV-4-11 IC50(nM)": "468.800±82.300",
+        "表1 HCT116 IC50(nM)": ">10000"
+      },
+      "activity_unit": "nM (TPI: μM)",
+      "target": "K562/MV-4-11/HCT116/THP-1; Abl1/FLT3; 微管聚合",
+      "condition": "CCK8 法；荧光法微管聚合；激酶酶活",
+      "table_id": "表1-表4",
+      "evidence_page": "p6-7",
+      "status": "有活性",
+      "note": "HRMS [M+H]+ 378.1566，计算 378.1561（Δ-0.0005）；本发明终产物"
+    },
+    {
+      "compound_id": "8f",
+      "name": "5-(3-(3,4,5-trimethoxyphenyl)-1H-pyrazolo[3,4-b]pyridin-5-yl)pyridin-3-amine",
+      "smiles": "COC1=C(OC)C(OC)=CC(C2=NNC3=C2C=C(C2=CN=CC(N)=C2)C=N3)=C1",
+      "formula": "C20H19N5O3",
+      "activity": {
+        "表1 K562 IC50(nM)": "NT",
+        "表1 MV-4-11 IC50(nM)": "929.333±111.861",
+        "表1 HCT116 IC50(nM)": "3674.500±266.579"
+      },
+      "activity_unit": "nM (TPI: μM)",
+      "target": "K562/MV-4-11/HCT116/THP-1; Abl1/FLT3; 微管聚合",
+      "condition": "CCK8 法；荧光法微管聚合；激酶酶活",
+      "table_id": "表1-表4",
+      "evidence_page": "p6-7",
+      "status": "有活性",
+      "note": "HRMS [M+H]+ 378.1566，计算 378.1561（Δ-0.0005）；本发明终产物"
+    },
+    {
+      "compound_id": "8g",
+      "name": "2-((2-methyl-5-(3-(3,4,5-trimethoxyphenyl)-1H-pyrazolo[3,4-b]pyridin-5-yl)phenyl)amino)ethan-1-ol",
+      "smiles": "COC1=C(OC)C(OC)=CC(C2=NNC3=C2C=C(C2=CC(NCCO)=C(C)C=C2)C=N3)=C1",
+      "formula": "C24H26N4O4",
+      "activity": {
+        "表1 K562 IC50(nM)": "0.008±0.003",
+        "表1 MV-4-11 IC50(nM)": "0.144±0.029",
+        "表1 HCT116 IC50(nM)": "0.054±0.005",
+        "表3 THP-1 IC50(nM)": "77.953±1.606",
+        "表3 MV-4-11 IC50(nM)": "0.144±0.029",
+        "表3 选择性倍数": "541.3",
+        "表4 Abl1 IC50(nM)": "88.1±2.7",
+        "表4 FLT3 IC50(nM)": "11.6±4.1",
+        "表4 TPI(μM)": "1.94±0.22"
+      },
+      "activity_unit": "nM (TPI: μM)",
+      "target": "K562/MV-4-11/HCT116/THP-1; Abl1/FLT3; 微管聚合",
+      "condition": "CCK8 法；荧光法微管聚合；激酶酶活",
+      "table_id": "表1-表4",
+      "evidence_page": "p6-7;p11-12;p13;p14-19",
+      "status": "有活性",
+      "note": "HRMS [M+H]+ 435.2032，计算 435.2027（Δ-0.0005）；最优化合物 8g"
+    },
+    {
+      "compound_id": "8h",
+      "name": "2-methyl-5-(3-(3,4,5-trimethoxyphenyl)-1H-pyrazolo[3,4-b]pyridin-5-yl)aniline",
+      "smiles": "COC1=C(OC)C(OC)=CC(C2=NNC3=C2C=C(C2=CC(N)=C(C)C=C2)C=N3)=C1",
+      "formula": "C22H22N4O3",
+      "activity": {
+        "表1 K562 IC50(nM)": "0.222±0.178",
+        "表1 MV-4-11 IC50(nM)": "62.950±3.494",
+        "表1 HCT116 IC50(nM)": "11.655±2.448",
+        "表3 THP-1 IC50(nM)": "287.033±12.266",
+        "表3 MV-4-11 IC50(nM)": "62.950±3.494",
+        "表3 选择性倍数": "4.6",
+        "表4 Abl1 IC50(nM)": "226.8±14.1",
+        "表4 FLT3 IC50(nM)": "11.7±6.3",
+        "表4 TPI(μM)": "4.68±0.19"
+      },
+      "activity_unit": "nM (TPI: μM)",
+      "target": "K562/MV-4-11/HCT116/THP-1; Abl1/FLT3; 微管聚合",
+      "condition": "CCK8 法；荧光法微管聚合；激酶酶活",
+      "table_id": "表1-表4",
+      "evidence_page": "p6-7;p11-12;p13",
+      "status": "有活性",
+      "note": "HRMS [M+H]+ 391.1770，计算 391.1765（Δ-0.0005）；本发明终产物"
+    },
+    {
+      "compound_id": "8i",
+      "name": "3-(3-(3,4,5-trimethoxyphenyl)-1H-pyrazolo[3,4-b]pyridin-5-yl)aniline",
+      "smiles": "COC1=C(OC)C(OC)=CC(C2=NNC3=C2C=C(C2=CC=CC(N)=C2)C=N3)=C1",
+      "formula": "C21H20N4O3",
+      "activity": {
+        "表1 K562 IC50(nM)": "0.019±0.005",
+        "表1 MV-4-11 IC50(nM)": "18.230±3.384",
+        "表1 HCT116 IC50(nM)": "1.547±0.051",
+        "表3 THP-1 IC50(nM)": "30.797±1.965",
+        "表3 MV-4-11 IC50(nM)": "18.230±3.384",
+        "表3 选择性倍数": "1.7",
+        "表4 Abl1 IC50(nM)": "71.4±10.6",
+        "表4 FLT3 IC50(nM)": "6.6±3.7",
+        "表4 TPI(μM)": "1.82"
+      },
+      "activity_unit": "nM (TPI: μM)",
+      "target": "K562/MV-4-11/HCT116/THP-1; Abl1/FLT3; 微管聚合",
+      "condition": "CCK8 法；荧光法微管聚合；激酶酶活",
+      "table_id": "表1-表4",
+      "evidence_page": "p6-7;p11-12;p13",
+      "status": "有活性",
+      "note": "HRMS [M+H]+ 377.1614，计算 377.1608（Δ-0.0006）；本发明终产物"
+    },
+    {
+      "compound_id": "8j",
+      "name": "5-(1H-indazol-4-yl)-3-(3,4,5-trimethoxyphenyl)-1H-pyrazolo[3,4-b]pyridine",
+      "smiles": "COC1=C(OC)C(OC)=CC(C2=NNC3=C2C=C(C2=C4C=NNC4=CC=C2)C=N3)=C1",
+      "formula": "C22H19N5O3",
+      "activity": {
+        "表1 K562 IC50(nM)": "37.907±15.043",
+        "表1 MV-4-11 IC50(nM)": "11.432±4.605",
+        "表1 HCT116 IC50(nM)": "5.570±1.173",
+        "表3 THP-1 IC50(nM)": "192.533±17.397",
+        "表3 MV-4-11 IC50(nM)": "11.432±4.605",
+        "表3 选择性倍数": "16.8",
+        "表4 Abl1 IC50(nM)": "122.1±6.6",
+        "表4 FLT3 IC50(nM)": "12.0±0.5",
+        "表4 TPI(μM)": "5.00"
+      },
+      "activity_unit": "nM (TPI: μM)",
+      "target": "K562/MV-4-11/HCT116/THP-1; Abl1/FLT3; 微管聚合",
+      "condition": "CCK8 法；荧光法微管聚合；激酶酶活",
+      "table_id": "表1-表4",
+      "evidence_page": "p6-7;p11-12;p13",
+      "status": "有活性",
+      "note": "HRMS [M+H]+ 402.1566，计算 402.1561（Δ-0.0005）；本发明终产物"
+    },
+    {
+      "compound_id": "8k",
+      "name": "5-(1H-indazol-5-yl)-3-(3,4,5-trimethoxyphenyl)-1H-pyrazolo[3,4-b]pyridine",
+      "smiles": "COC1=C(OC)C(OC)=CC(C2=NNC3=C2C=C(C2=CC4=C(C=C2)NN=C4)C=N3)=C1",
+      "formula": "C22H19N5O3",
+      "activity": {
+        "表1 K562 IC50(nM)": "30.190±3.916",
+        "表1 MV-4-11 IC50(nM)": "73.333±4.704",
+        "表1 HCT116 IC50(nM)": "37.553±6.660",
+        "表3 THP-1 IC50(nM)": "68.167±11.339",
+        "表3 MV-4-11 IC50(nM)": "73.333±4.704",
+        "表3 选择性倍数": "0.9",
+        "表4 Abl1 IC50(nM)": "17.8% (1 μM)",
+        "表4 FLT3 IC50(nM)": "9.9±6.5",
+        "表4 TPI(μM)": "-"
+      },
+      "activity_unit": "nM (TPI: μM)",
+      "target": "K562/MV-4-11/HCT116/THP-1; Abl1/FLT3; 微管聚合",
+      "condition": "CCK8 法；荧光法微管聚合；激酶酶活",
+      "table_id": "表1-表4",
+      "evidence_page": "p6-7;p11-12;p13",
+      "status": "有活性",
+      "note": "HRMS [M+H]+ 402.1566，计算 402.1561（Δ-0.0005）；本发明终产物"
+    },
+    {
+      "compound_id": "8l",
+      "name": "5-(1H-indol-3-yl)-3-(3,4,5-trimethoxyphenyl)-1H-pyrazolo[3,4-b]pyridine",
+      "smiles": "COC1=C(OC)C(OC)=CC(C2=NNC3=C2C=C(C2=CNC4=CC=CC=C24)C=N3)=C1",
+      "formula": "C23H20N4O3",
+      "activity": {
+        "表1 K562 IC50(nM)": "36.713±0.835",
+        "表1 MV-4-11 IC50(nM)": "66.567±2.601",
+        "表1 HCT116 IC50(nM)": "23.143±2.601"
+      },
+      "activity_unit": "nM (TPI: μM)",
+      "target": "K562/MV-4-11/HCT116/THP-1; Abl1/FLT3; 微管聚合",
+      "condition": "CCK8 法；荧光法微管聚合；激酶酶活",
+      "table_id": "表1-表4",
+      "evidence_page": "p6-7",
+      "status": "有活性",
+      "note": "HRMS [M+H]+ 401.1614，计算 401.1608（Δ-0.0006）；本发明终产物"
+    },
+    {
+      "compound_id": "9a",
+      "name": "2-hydroxy-N-(2-methyl-5-(3-(3,4,5-trimethoxyphenyl)-1H-pyrazolo[3,4-b]pyridin-5-yl)phenyl)acetamide",
+      "smiles": "COC1=C(OC)C(OC)=CC(C2=NNC3=C2C=C(C2=CC(NC(=O)CO)=C(C)C=C2)C=N3)=C1",
+      "formula": "C24H24N4O5",
+      "activity": {
+        "表2 K562 IC50(nM)": "17.400±3.056",
+        "表2 MV-4-11 IC50(nM)": "54.197±9.475",
+        "表2 HCT116 IC50(nM)": "10.973±0.720"
+      },
+      "activity_unit": "nM (TPI: μM)",
+      "target": "K562/MV-4-11/HCT116/THP-1; Abl1/FLT3; 微管聚合",
+      "condition": "CCK8 法；荧光法微管聚合；激酶酶活",
+      "table_id": "表1-表4",
+      "evidence_page": "p9-11",
+      "status": "有活性",
+      "note": "HRMS [M+H]+ 449.1825，计算 449.1819（Δ-0.0006）；本发明终产物"
+    },
+    {
+      "compound_id": "9b",
+      "name": "2-amino-N-(2-methyl-5-(3-(3,4,5-trimethoxyphenyl)-1H-pyrazolo[3,4-b]pyridin-5-yl)phenyl)acetamide",
+      "smiles": "COC1=C(OC)C(OC)=CC(C2=NNC3=C2C=C(C2=CC(NC(=O)CN)=C(C)C=C2)C=N3)=C1",
+      "formula": "C24H25N5O4",
+      "activity": {
+        "表2 K562 IC50(nM)": "70.063±0.434",
+        "表2 MV-4-11 IC50(nM)": "1194.333±94.119",
+        "表2 HCT116 IC50(nM)": "476.150±13.081"
+      },
+      "activity_unit": "nM (TPI: μM)",
+      "target": "K562/MV-4-11/HCT116/THP-1; Abl1/FLT3; 微管聚合",
+      "condition": "CCK8 法；荧光法微管聚合；激酶酶活",
+      "table_id": "表1-表4",
+      "evidence_page": "p9-11",
+      "status": "有活性",
+      "note": "HRMS [M+H]+ 448.1985，计算 448.1979（Δ-0.0006）；本发明终产物"
+    },
+    {
+      "compound_id": "9c",
+      "name": "2-methoxy-N-(2-methyl-5-(3-(3,4,5-trimethoxyphenyl)-1H-pyrazolo[3,4-b]pyridin-5-yl)phenyl)acetamide",
+      "smiles": "COCC(=O)NC1=C(C)C=CC(C2=CC3=C(N=C2)NN=C3C2=CC(OC)=C(OC)C(OC)=C2)=C1",
+      "formula": "C25H26N4O5",
+      "activity": {
+        "表2 K562 IC50(nM)": "519.533±151.365",
+        "表2 MV-4-11 IC50(nM)": "520.633±76.112",
+        "表2 HCT116 IC50(nM)": "582.200±82.067"
+      },
+      "activity_unit": "nM (TPI: μM)",
+      "target": "K562/MV-4-11/HCT116/THP-1; Abl1/FLT3; 微管聚合",
+      "condition": "CCK8 法；荧光法微管聚合；激酶酶活",
+      "table_id": "表1-表4",
+      "evidence_page": "p9-11",
+      "status": "有活性",
+      "note": "HRMS [M+H]+ 463.1985，计算 463.1976（Δ-0.0009）；本发明终产物"
+    },
+    {
+      "compound_id": "9d",
+      "name": "1-((2-methyl-5-(3-(3,4,5-trimethoxyphenyl)-1H-pyrazolo[3,4-b]pyridin-5-yl)phenyl)amino)propan-2-ol",
+      "smiles": "COC1=C(OC)C(OC)=CC(C2=NNC3=C2C=C(C2=CC(NCC(C)O)=C(C)C=C2)C=N3)=C1",
+      "formula": "C25H28N4O4",
+      "activity": {
+        "表2 K562 IC50(nM)": "2.876±1.875",
+        "表2 MV-4-11 IC50(nM)": "14.763±2.819",
+        "表2 HCT116 IC50(nM)": "89.953±11.299",
+        "表3 THP-1 IC50(nM)": "293.867±11.652",
+        "表3 MV-4-11 IC50(nM)": "14.763±2.819",
+        "表3 选择性倍数": "19.9"
+      },
+      "activity_unit": "nM (TPI: μM)",
+      "target": "K562/MV-4-11/HCT116/THP-1; Abl1/FLT3; 微管聚合",
+      "condition": "CCK8 法；荧光法微管聚合；激酶酶活",
+      "table_id": "表1-表4",
+      "evidence_page": "p9-11;p11-12",
+      "status": "有活性",
+      "note": "HRMS [M+H]+ 449.2189，计算 449.2183（Δ-0.0006）；本发明终产物"
+    },
+    {
+      "compound_id": "9e",
+      "name": "2-(methyl(2-methyl-5-(3-(3,4,5-trimethoxyphenyl)-1H-pyrazolo[3,4-b]pyridin-5-yl)phenyl)amino)ethan-1-ol",
+      "smiles": "COC1=C(OC)C(OC)=CC(C2=NNC3=C2C=C(C2=CC(N(C)CCO)=C(C)C=C2)C=N3)=C1",
+      "formula": "C25H28N4O4",
+      "activity": {
+        "表2 K562 IC50(nM)": "1062.200±229.627",
+        "表2 MV-4-11 IC50(nM)": "619.200",
+        "表2 HCT116 IC50(nM)": "253.967±83.931"
+      },
+      "activity_unit": "nM (TPI: μM)",
+      "target": "K562/MV-4-11/HCT116/THP-1; Abl1/FLT3; 微管聚合",
+      "condition": "CCK8 法；荧光法微管聚合；激酶酶活",
+      "table_id": "表1-表4",
+      "evidence_page": "p9-11",
+      "status": "有活性",
+      "note": "HRMS [M+H]+ 449.2189，计算 449.2183（Δ-0.0006）；本发明终产物"
+    },
+    {
+      "compound_id": "9f",
+      "name": "3-((2-methyl-5-(3-(3,4,5-trimethoxyphenyl)-1H-pyrazolo[3,4-b]pyridin-5-yl)phenyl)amino)propan-1-ol",
+      "smiles": "COC1=C(OC)C(OC)=CC(C2=NNC3=C2C=C(C2=CC(NCCCO)=C(C)C=C2)C=N3)=C1",
+      "formula": "C25H28N4O4",
+      "activity": {
+        "表2 K562 IC50(nM)": "20.587±1.070",
+        "表2 MV-4-11 IC50(nM)": "118.467±7.553",
+        "表2 HCT116 IC50(nM)": "10.973±0.720"
+      },
+      "activity_unit": "nM (TPI: μM)",
+      "target": "K562/MV-4-11/HCT116/THP-1; Abl1/FLT3; 微管聚合",
+      "condition": "CCK8 法；荧光法微管聚合；激酶酶活",
+      "table_id": "表1-表4",
+      "evidence_page": "p9-11",
+      "status": "有活性",
+      "note": "HRMS [M+H]+ 449.2189，计算 449.2183（Δ-0.0006）；本发明终产物"
+    },
+    {
+      "compound_id": "9g",
+      "name": "4-((2-methyl-5-(3-(3,4,5-trimethoxyphenyl)-1H-pyrazolo[3,4-b]pyridin-5-yl)phenyl)amino)butan-1-ol",
+      "smiles": "COC1=C(OC)C(OC)=CC(C2=NNC3=C2C=C(C2=CC(NCCCCO)=C(C)C=C2)C=N3)=C1",
+      "formula": "C26H30N4O4",
+      "activity": {
+        "表2 K562 IC50(nM)": "100.570±5.029",
+        "表2 MV-4-11 IC50(nM)": "76.325±1.054",
+        "表2 HCT116 IC50(nM)": "53.960±2.546"
+      },
+      "activity_unit": "nM (TPI: μM)",
+      "target": "K562/MV-4-11/HCT116/THP-1; Abl1/FLT3; 微管聚合",
+      "condition": "CCK8 法；荧光法微管聚合；激酶酶活",
+      "table_id": "表1-表4",
+      "evidence_page": "p9-11",
+      "status": "有活性",
+      "note": "HRMS [M+H]+ 463.2345，计算 463.2340（Δ-0.0005）；本发明终产物"
+    },
+    {
+      "compound_id": "9h",
+      "name": "N1,N1-dimethyl-N2-(2-methyl-5-(3-(3,4,5-trimethoxyphenyl)-1H-pyrazolo[3,4-b]pyridin-5-yl)phenyl)ethane-1,2-diamine",
+      "smiles": "COC1=C(OC)C(OC)=CC(C2=NNC3=C2C=C(C2=CC(NCCN(C)C)=C(C)C=C2)C=N3)=C1",
+      "formula": "C26H31N5O3",
+      "activity": {
+        "表2 K562 IC50(nM)": "69.387±35.870",
+        "表2 MV-4-11 IC50(nM)": "1051±30.806",
+        "表2 HCT116 IC50(nM)": "186.567±16.581"
+      },
+      "activity_unit": "nM (TPI: μM)",
+      "target": "K562/MV-4-11/HCT116/THP-1; Abl1/FLT3; 微管聚合",
+      "condition": "CCK8 法；荧光法微管聚合；激酶酶活",
+      "table_id": "表1-表4",
+      "evidence_page": "p9-11",
+      "status": "有活性",
+      "note": "HRMS [M+H]+ 462.2505，计算 462.2500（Δ-0.0005）；本发明终产物"
+    },
+    {
+      "compound_id": "9i",
+      "name": "N1,N1-diethyl-N2-(2-methyl-5-(3-(3,4,5-trimethoxyphenyl)-1H-pyrazolo[3,4-b]pyridin-5-yl)phenyl)ethane-1,2-diamine",
+      "smiles": "CCN(CC)CCNC1=C(C)C=CC(C2=CC3=C(N=C2)NN=C3C2=CC(OC)=C(OC)C(OC)=C2)=C1",
+      "formula": "C28H35N5O3",
+      "activity": {
+        "表2 K562 IC50(nM)": "712.700±30.472",
+        "表2 MV-4-11 IC50(nM)": "28.333±5.006",
+        "表2 HCT116 IC50(nM)": "NT"
+      },
+      "activity_unit": "nM (TPI: μM)",
+      "target": "K562/MV-4-11/HCT116/THP-1; Abl1/FLT3; 微管聚合",
+      "condition": "CCK8 法；荧光法微管聚合；激酶酶活",
+      "table_id": "表1-表4",
+      "evidence_page": "p9-11",
+      "status": "有活性",
+      "note": "HRMS [M+H]+ 490.2818，计算 490.2813（Δ-0.0005）；本发明终产物"
+    },
+    {
+      "compound_id": "9j",
+      "name": "2-methyl-N-(2-(pyrrolidin-1-yl)ethyl)-5-(3-(3,4,5-trimethoxyphenyl)-1H-pyrazolo[3,4-b]pyridin-5-yl)aniline",
+      "smiles": "COC1=C(OC)C(OC)=CC(C2=NNC3=C2C=C(C2=CC(NCCN4CCCC4)=C(C)C=C2)C=N3)=C1",
+      "formula": "C28H33N5O3",
+      "activity": {
+        "表2 K562 IC50(nM)": "817.967±90.152",
+        "表2 MV-4-11 IC50(nM)": "NT",
+        "表2 HCT116 IC50(nM)": "613.800±23.759"
+      },
+      "activity_unit": "nM (TPI: μM)",
+      "target": "K562/MV-4-11/HCT116/THP-1; Abl1/FLT3; 微管聚合",
+      "condition": "CCK8 法；荧光法微管聚合；激酶酶活",
+      "table_id": "表1-表4",
+      "evidence_page": "p9-11",
+      "status": "有活性",
+      "note": "HRMS [M+H]+ 488.2662，计算 488.2656（Δ-0.0006）；本发明终产物"
+    },
+    {
+      "compound_id": "9k",
+      "name": "4-(3-(3-(3,4,5-trimethoxyphenyl)-1H-pyrazolo[3,4-b]pyridin-5-yl)phenyl)morpholine",
+      "smiles": "COC1=C(OC)C(OC)=CC(C2=NNC3=C2C=C(C2=CC(N4CCOCC4)=CC=C2)C=N3)=C1",
+      "formula": "C25H26N4O4",
+      "activity": {
+        "表2 K562 IC50(nM)": "NT",
+        "表2 MV-4-11 IC50(nM)": "NT",
+        "表2 HCT116 IC50(nM)": "3170"
+      },
+      "activity_unit": "nM (TPI: μM)",
+      "target": "K562/MV-4-11/HCT116/THP-1; Abl1/FLT3; 微管聚合",
+      "condition": "CCK8 法；荧光法微管聚合；激酶酶活",
+      "table_id": "表1-表4",
+      "evidence_page": "p9-11",
+      "status": "有活性",
+      "note": "HRMS [M+H]+ 447.2032，计算 447.2027（Δ-0.0005）；本发明终产物"
+    },
+    {
+      "compound_id": "9l",
+      "name": "N,2-dimethyl-5-(3-(3,4,5-trimethoxyphenyl)-1H-pyrazolo[3,4-b]pyridin-5-yl)aniline",
+      "smiles": "CNC1=C(C)C=CC(C2=CC3=C(N=C2)NN=C3C2=CC(OC)=C(OC)C(OC)=C2)=C1",
+      "formula": "C23H24N4O3",
+      "activity": {
+        "表2 K562 IC50(nM)": "220.800±9.842",
+        "表2 MV-4-11 IC50(nM)": "397.300±18.856",
+        "表2 HCT116 IC50(nM)": "72.075±0.219"
+      },
+      "activity_unit": "nM (TPI: μM)",
+      "target": "K562/MV-4-11/HCT116/THP-1; Abl1/FLT3; 微管聚合",
+      "condition": "CCK8 法；荧光法微管聚合；激酶酶活",
+      "table_id": "表1-表4",
+      "evidence_page": "p9-11",
+      "status": "有活性",
+      "note": "HRMS [M+H]+ 405.1927，计算 405.1921（Δ-0.0006）；本发明终产物"
+    },
+    {
+      "compound_id": "9m",
+      "name": "2-(2-methyl-5-(3-(3,4,5-trimethoxyphenyl)-1H-pyrazolo[3,4-b]pyridin-5-yl)phenoxy)ethan-1-ol",
+      "smiles": "COC1=C(OC)C(OC)=CC(C2=NNC3=C2C=C(C2=CC(OCCO)=C(C)C=C2)C=N3)=C1",
+      "formula": "C24H25N3O5",
+      "activity": {
+        "表2 K562 IC50(nM)": "295.833±15.273",
+        "表2 MV-4-11 IC50(nM)": "500.233±95.465",
+        "表2 HCT116 IC50(nM)": "74.493±11.302"
+      },
+      "activity_unit": "nM (TPI: μM)",
+      "target": "K562/MV-4-11/HCT116/THP-1; Abl1/FLT3; 微管聚合",
+      "condition": "CCK8 法；荧光法微管聚合；激酶酶活",
+      "table_id": "表1-表4",
+      "evidence_page": "p9-11",
+      "status": "有活性",
+      "note": "HRMS [M+H]+ 436.1872，计算 436.1867（Δ-0.0005）；本发明终产物"
+    },
+    {
+      "compound_id": "9n",
+      "name": "2-((2-fluoro-5-(3-(3,4,5-trimethoxyphenyl)-1H-pyrazolo[3,4-b]pyridin-5-yl)phenyl)amino)ethan-1-ol",
+      "smiles": "COC1=C(OC)C(OC)=CC(C2=NNC3=C2C=C(C2=CC(NCCO)=C(F)C=C2)C=N3)=C1",
+      "formula": "C23H23FN4O4",
+      "activity": {
+        "表2 K562 IC50(nM)": "27.010±1.083",
+        "表2 MV-4-11 IC50(nM)": "71.207±5.381",
+        "表2 HCT116 IC50(nM)": "2.426±0.422"
+      },
+      "activity_unit": "nM (TPI: μM)",
+      "target": "K562/MV-4-11/HCT116/THP-1; Abl1/FLT3; 微管聚合",
+      "condition": "CCK8 法；荧光法微管聚合；激酶酶活",
+      "table_id": "表1-表4",
+      "evidence_page": "p9-11",
+      "status": "有活性",
+      "note": "HRMS [M+H]+ 439.1782，计算 439.1776（Δ-0.0006）；本发明终产物"
+    },
+    {
+      "compound_id": "9o",
+      "name": "2-fluoro-5-(3-(3,4,5-trimethoxyphenyl)-1H-pyrazolo[3,4-b]pyridin-5-yl)aniline",
+      "smiles": "COC1=C(OC)C(OC)=CC(C2=NNC3=C2C=C(C2=CC(N)=C(F)C=C2)C=N3)=C1",
+      "formula": "C21H19FN4O3",
+      "activity": {
+        "表2 K562 IC50(nM)": "303.400±8.300",
+        "表2 MV-4-11 IC50(nM)": "40.037±1.027",
+        "表2 HCT116 IC50(nM)": "11.073±0.645"
+      },
+      "activity_unit": "nM (TPI: μM)",
+      "target": "K562/MV-4-11/HCT116/THP-1; Abl1/FLT3; 微管聚合",
+      "condition": "CCK8 法；荧光法微管聚合；激酶酶活",
+      "table_id": "表1-表4",
+      "evidence_page": "p9-11",
+      "status": "有活性",
+      "note": "HRMS [M+H]+ 395.1519，计算 395.1514（Δ-0.0005）；本发明终产物"
+    },
+    {
+      "compound_id": "9p",
+      "name": "2-((5-(3-(3,4,5-trimethoxyphenyl)-1H-pyrazolo[3,4-b]pyridin-5-yl)pyridin-3-yl)amino)ethan-1-ol",
+      "smiles": "COC1=C(OC)C(OC)=CC(C2=NNC3=C2C=C(C2=CN=CC(NCCO)=C2)C=N3)=C1",
+      "formula": "C22H23N5O4",
+      "activity": {
+        "表2 K562 IC50(nM)": "NT",
+        "表2 MV-4-11 IC50(nM)": "NT",
+        "表2 HCT116 IC50(nM)": ">10000"
+      },
+      "activity_unit": "nM (TPI: μM)",
+      "target": "K562/MV-4-11/HCT116/THP-1; Abl1/FLT3; 微管聚合",
+      "condition": "CCK8 法；荧光法微管聚合；激酶酶活",
+      "table_id": "表1-表4",
+      "evidence_page": "p9-11",
+      "status": "有活性",
+      "note": "HRMS [M+H]+ 422.1828，计算 422.1823（Δ-0.0005）；本发明终产物"
+    },
+    {
+      "compound_id": "9q",
+      "name": "5-(1,2,3,6-tetrahydropyridin-4-yl)-3-(3,4,5-trimethoxyphenyl)-1H-pyrazolo[3,4-b]pyridine",
+      "smiles": "COC1=C(OC)C(OC)=CC(C2=NNC3=C2C=C(C2=CCNCC2)C=N3)=C1",
+      "formula": "C20H22N4O3",
+      "activity": {
+        "表2 K562 IC50(nM)": "NT",
+        "表2 MV-4-11 IC50(nM)": "NT",
+        "表2 HCT116 IC50(nM)": ">10000"
+      },
+      "activity_unit": "nM (TPI: μM)",
+      "target": "K562/MV-4-11/HCT116/THP-1; Abl1/FLT3; 微管聚合",
+      "condition": "CCK8 法；荧光法微管聚合；激酶酶活",
+      "table_id": "表1-表4",
+      "evidence_page": "p9-11",
+      "status": "有活性",
+      "note": "HRMS [M+H]+ 367.1770，计算 367.1765（Δ-0.0005）；本发明终产物"
+    },
+    {
+      "compound_id": "9r",
+      "name": "5-(3-methyl-1H-pyrazol-4-yl)-3-(3,4,5-trimethoxyphenyl)-1H-pyrazolo[3,4-b]pyridine",
+      "smiles": "COC1=C(OC)C(OC)=CC(C2=NNC3=C2C=C(C2=CNN=C2C)C=N3)=C1",
+      "formula": "C19H19N5O3",
+      "activity": {
+        "表2 K562 IC50(nM)": "NT",
+        "表2 MV-4-11 IC50(nM)": "NT",
+        "表2 HCT116 IC50(nM)": "3044"
+      },
+      "activity_unit": "nM (TPI: μM)",
+      "target": "K562/MV-4-11/HCT116/THP-1; Abl1/FLT3; 微管聚合",
+      "condition": "CCK8 法；荧光法微管聚合；激酶酶活",
+      "table_id": "表1-表4",
+      "evidence_page": "p9-11",
+      "status": "有活性",
+      "note": "HRMS [M+H]+ 366.1566，计算 366.1561（Δ-0.0005）；本发明终产物"
+    },
+    {
+      "compound_id": "9s",
+      "name": "4-(3-(3,4,5-trimethoxyphenyl)-1H-pyrazolo[3,4-b]pyridin-5-yl)isoxazole",
+      "smiles": "COC1=C(OC)C(OC)=CC(C2=NNC3=C2C=C(C2=CON=C2)C=N3)=C1",
+      "formula": "C18H16N4O4",
+      "activity": {
+        "表2 K562 IC50(nM)": "NT",
+        "表2 MV-4-11 IC50(nM)": "NT",
+        "表2 HCT116 IC50(nM)": ">10000"
+      },
+      "activity_unit": "nM (TPI: μM)",
+      "target": "K562/MV-4-11/HCT116/THP-1; Abl1/FLT3; 微管聚合",
+      "condition": "CCK8 法；荧光法微管聚合；激酶酶活",
+      "table_id": "表1-表4",
+      "evidence_page": "p9-11",
+      "status": "有活性",
+      "note": "HRMS [M+H]+ 353.1250，计算 353.1244（Δ-0.0006）；本发明终产物"
+    },
+    {
+      "compound_id": "9t",
+      "name": "2-((5-(3-(3,4-dimethoxyphenyl)-1H-pyrazolo[3,4-b]pyridin-5-yl)-2-methylphenyl)amino)ethan-1-ol",
+      "smiles": "COC1=C(OC)C=C(C2=NNC3=C2C=C(C2=CC(NCCO)=C(C)C=C2)C=N3)C=C1",
+      "formula": "C23H24N4O3",
+      "activity": {
+        "表2 K562 IC50(nM)": "905.800±60.900",
+        "表2 MV-4-11 IC50(nM)": "461.900±11.437",
+        "表2 HCT116 IC50(nM)": "36.690±26.729"
+      },
+      "activity_unit": "nM (TPI: μM)",
+      "target": "K562/MV-4-11/HCT116/THP-1; Abl1/FLT3; 微管聚合",
+      "condition": "CCK8 法；荧光法微管聚合；激酶酶活",
+      "table_id": "表1-表4",
+      "evidence_page": "p9-11",
+      "status": "有活性",
+      "note": "HRMS [M+H]+ 405.1927，计算 405.1921（Δ-0.0006）；本发明终产物"
+    },
+    {
+      "compound_id": "9u",
+      "name": "2-((5-(3-(4-methoxyphenyl)-1H-pyrazolo[3,4-b]pyridin-5-yl)-2-methylphenyl)amino)ethan-1-ol",
+      "smiles": "COC1=CC=C(C2=NNC3=C2C=C(C2=CC(NCCO)=C(C)C=C2)C=N3)C=C1",
+      "formula": "C22H22N4O2",
+      "activity": {
+        "表2 K562 IC50(nM)": "NT",
+        "表2 MV-4-11 IC50(nM)": "NT",
+        "表2 HCT116 IC50(nM)": ">10000"
+      },
+      "activity_unit": "nM (TPI: μM)",
+      "target": "K562/MV-4-11/HCT116/THP-1; Abl1/FLT3; 微管聚合",
+      "condition": "CCK8 法；荧光法微管聚合；激酶酶活",
+      "table_id": "表1-表4",
+      "evidence_page": "p9-11",
+      "status": "有活性",
+      "note": "HRMS [M+H]+ 375.1821，计算 375.1816（Δ-0.0005）；本发明终产物"
+    },
+    {
+      "compound_id": "9v",
+      "name": "3-(3-(3,5-dimethoxyphenyl)-1H-pyrazolo[3,4-b]pyridin-5-yl)phenol",
+      "smiles": "COC1=CC(OC)=CC(C2=NNC3=C2C=C(C2=CC=CC(O)=C2)C=N3)=C1",
+      "formula": "C20H17N3O3",
+      "activity": {
+        "表2 K562 IC50(nM)": "NT",
+        "表2 MV-4-11 IC50(nM)": "NT",
+        "表2 HCT116 IC50(nM)": "698.200±11.300"
+      },
+      "activity_unit": "nM (TPI: μM)",
+      "target": "K562/MV-4-11/HCT116/THP-1; Abl1/FLT3; 微管聚合",
+      "condition": "CCK8 法；荧光法微管聚合；激酶酶活",
+      "table_id": "表1-表4",
+      "evidence_page": "p9-11",
+      "status": "有活性",
+      "note": "HRMS [M+H]+ 348.1348，计算 348.1343（Δ-0.0005）；本发明终产物"
+    },
+    {
+      "compound_id": "9w",
+      "name": "3-(3-(3,4,5-trimethoxyphenyl)-1H-pyrazolo[3,4-b]pyrazin-5-yl)phenol",
+      "smiles": "COC1=C(OC)C(OC)=CC(C2=NNC3=C2N=C(C2=CC=CC(O)=C2)C=N3)=C1",
+      "formula": "C20H18N4O4",
+      "activity": {
+        "表2 K562 IC50(nM)": "NT",
+        "表2 MV-4-11 IC50(nM)": "255.900±39.739",
+        "表2 HCT116 IC50(nM)": "723.950±12.940"
+      },
+      "activity_unit": "nM (TPI: μM)",
+      "target": "K562/MV-4-11/HCT116/THP-1; Abl1/FLT3; 微管聚合",
+      "condition": "CCK8 法；荧光法微管聚合；激酶酶活",
+      "table_id": "表1-表4",
+      "evidence_page": "p9-11",
+      "status": "有活性",
+      "note": "HRMS [M+H]+ 379.1406，计算 379.1401（Δ-0.0005）；本发明终产物"
+    },
+    {
+      "compound_id": "9x",
+      "name": "2-((2-methyl-5-(3-(3,4,5-trimethoxyphenyl)-1H-pyrazolo[3,4-b]pyrazin-5-yl)phenyl)amino)ethan-1-ol",
+      "smiles": "COC1=C(OC)C(OC)=CC(C2=NNC3=C2N=C(C2=CC(NCCO)=C(C)C=C2)C=N3)=C1",
+      "formula": "C23H25N5O4",
+      "activity": {
+        "表2 K562 IC50(nM)": "53.910±1.612",
+        "表2 MV-4-11 IC50(nM)": "70.245±1.308",
+        "表2 HCT116 IC50(nM)": "18.375±0.771"
+      },
+      "activity_unit": "nM (TPI: μM)",
+      "target": "K562/MV-4-11/HCT116/THP-1; Abl1/FLT3; 微管聚合",
+      "condition": "CCK8 法；荧光法微管聚合；激酶酶活",
+      "table_id": "表1-表4",
+      "evidence_page": "p9-11",
+      "status": "有活性",
+      "note": "HRMS [M+H]+ 436.1985，计算 436.1979（Δ-0.0006）；本发明终产物"
+    }
+  ],
+  "table1": {
+    "8a": [
+      "0.276±0.065",
+      "9.646±1.067",
+      "0.088±0.048"
+    ],
+    "8b": [
+      "NT",
+      "2782±17.692",
+      "234.500±42.144"
+    ],
+    "8c": [
+      "21.317±1.010",
+      "40.605±15.776",
+      "64.790±12.572"
+    ],
+    "8d": [
+      "0.298±0.036",
+      "30.033±2.455",
+      "40.907±4.268"
+    ],
+    "8e": [
+      "NT",
+      "468.800±82.300",
+      ">10000"
+    ],
+    "8f": [
+      "NT",
+      "929.333±111.861",
+      "3674.500±266.579"
+    ],
+    "8g": [
+      "0.008±0.003",
+      "0.144±0.029",
+      "0.054±0.005"
+    ],
+    "8h": [
+      "0.222±0.178",
+      "62.950±3.494",
+      "11.655±2.448"
+    ],
+    "8i": [
+      "0.019±0.005",
+      "18.230±3.384",
+      "1.547±0.051"
+    ],
+    "8j": [
+      "37.907±15.043",
+      "11.432±4.605",
+      "5.570±1.173"
+    ],
+    "8k": [
+      "30.190±3.916",
+      "73.333±4.704",
+      "37.553±6.660"
+    ],
+    "8l": [
+      "36.713±0.835",
+      "66.567±2.601",
+      "23.143±2.601"
+    ]
+  },
+  "table2": {
+    "9a": [
+      "17.400±3.056",
+      "54.197±9.475",
+      "10.973±0.720"
+    ],
+    "9b": [
+      "70.063±0.434",
+      "1194.333±94.119",
+      "476.150±13.081"
+    ],
+    "9c": [
+      "519.533±151.365",
+      "520.633±76.112",
+      "582.200±82.067"
+    ],
+    "9d": [
+      "2.876±1.875",
+      "14.763±2.819",
+      "89.953±11.299"
+    ],
+    "9e": [
+      "1062.200±229.627",
+      "619.200",
+      "253.967±83.931"
+    ],
+    "9f": [
+      "20.587±1.070",
+      "118.467±7.553",
+      "10.973±0.720"
+    ],
+    "9g": [
+      "100.570±5.029",
+      "76.325±1.054",
+      "53.960±2.546"
+    ],
+    "9h": [
+      "69.387±35.870",
+      "1051±30.806",
+      "186.567±16.581"
+    ],
+    "9i": [
+      "712.700±30.472",
+      "28.333±5.006",
+      "NT"
+    ],
+    "9j": [
+      "817.967±90.152",
+      "NT",
+      "613.800±23.759"
+    ],
+    "9k": [
+      "NT",
+      "NT",
+      "3170"
+    ],
+    "9l": [
+      "220.800±9.842",
+      "397.300±18.856",
+      "72.075±0.219"
+    ],
+    "9m": [
+      "295.833±15.273",
+      "500.233±95.465",
+      "74.493±11.302"
+    ],
+    "9n": [
+      "27.010±1.083",
+      "71.207±5.381",
+      "2.426±0.422"
+    ],
+    "9o": [
+      "303.400±8.300",
+      "40.037±1.027",
+      "11.073±0.645"
+    ],
+    "9p": [
+      "NT",
+      "NT",
+      ">10000"
+    ],
+    "9q": [
+      "NT",
+      "NT",
+      ">10000"
+    ],
+    "9r": [
+      "NT",
+      "NT",
+      "3044"
+    ],
+    "9s": [
+      "NT",
+      "NT",
+      ">10000"
+    ],
+    "9t": [
+      "905.800±60.900",
+      "461.900±11.437",
+      "36.690±26.729"
+    ],
+    "9u": [
+      "NT",
+      "NT",
+      ">10000"
+    ],
+    "9v": [
+      "NT",
+      "NT",
+      "698.200±11.300"
+    ],
+    "9w": [
+      "NT",
+      "255.900±39.739",
+      "723.950±12.940"
+    ],
+    "9x": [
+      "53.910±1.612",
+      "70.245±1.308",
+      "18.375±0.771"
+    ]
+  },
+  "table3": {
+    "8a": [
+      "115.267±8.550",
+      "9.646±1.067",
+      "11.9"
+    ],
+    "8d": [
+      "92.070±14.059",
+      "30.033±2.455",
+      "3.1"
+    ],
+    "8g": [
+      "77.953±1.606",
+      "0.144±0.029",
+      "541.3"
+    ],
+    "8h": [
+      "287.033±12.266",
+      "62.950±3.494",
+      "4.6"
+    ],
+    "8i": [
+      "30.797±1.965",
+      "18.230±3.384",
+      "1.7"
+    ],
+    "8j": [
+      "192.533±17.397",
+      "11.432±4.605",
+      "16.8"
+    ],
+    "8k": [
+      "68.167±11.339",
+      "73.333±4.704",
+      "0.9"
+    ],
+    "9d": [
+      "293.867±11.652",
+      "14.763±2.819",
+      "19.9"
+    ]
+  },
+  "table4": {
+    "8a": [
+      "24.5±4.0",
+      "22.4±12.6",
+      "3.43"
+    ],
+    "8d": [
+      "38.3±2.8",
+      "23.6±5.7",
+      "2.16±0.32"
+    ],
+    "8g": [
+      "88.1±2.7",
+      "11.6±4.1",
+      "1.94±0.22"
+    ],
+    "8h": [
+      "226.8±14.1",
+      "11.7±6.3",
+      "4.68±0.19"
+    ],
+    "8i": [
+      "71.4±10.6",
+      "6.6±3.7",
+      "1.82"
+    ],
+    "8j": [
+      "122.1±6.6",
+      "12.0±0.5",
+      "5.00"
+    ],
+    "8k": [
+      "17.8% (1 μM)",
+      "9.9±6.5",
+      "-"
+    ]
+  },
+  "table1_ref": {
+    "S10": [
+      "214.133±8.203",
+      "310.433±13.319",
+      "218.500±16.200"
+    ],
+    "Paclitaxel (1)": [
+      "17.200±3.900",
+      "3.400±1.439",
+      "0.896±0.143"
+    ],
+    "Vincristine (2)": [
+      "17.287±5.096",
+      "1.302±0.319",
+      "48.427±11.491"
+    ],
+    "Phenstatin (5)": [
+      "33.557±0.645",
+      "12.347±2.752",
+      "18.603±5.700"
+    ],
+    "Imatinib": [
+      "179.300±8.877",
+      "NT",
+      "NT"
+    ],
+    "Gilteritinib": [
+      "NT",
+      "1.179±0.196",
+      "NT"
+    ]
+  },
+  "table3_ref": {
+    "Paclitaxel (1)": [
+      "<1.5",
+      "3.400±1.439",
+      "-"
+    ]
+  },
+  "table4_ref": {
+    "Phenstatin (5)": [
+      "-",
+      "-",
+      "1.03±0.17"
+    ]
+  },
+  "table5_8g": [
+    [
+      "HT-29",
+      "7.985±3.075"
+    ],
+    [
+      "MOLT-4",
+      "6.794±1.747"
+    ],
+    [
+      "A549",
+      "0.169±0.141"
+    ],
+    [
+      "MCF7",
+      "123.777±68.808"
+    ],
+    [
+      "MDA-MB-231",
+      "25.137±5.625"
+    ],
+    [
+      "PLC8024",
+      "21.553±14.907"
+    ],
+    [
+      "PANC-1",
+      "224.867±74.313"
+    ],
+    [
+      "MIHA",
+      ">10000"
+    ],
+    [
+      "A549/TAX",
+      "168±32"
+    ],
+    [
+      "K562/ADR",
+      "693±136"
+    ]
+  ],
+  "table6_pk": [
+    [
+      "AUC(0-t) (μg/L·h)",
+      "IV 5 mg/kg",
+      "1147.8±216.1",
+      "Oral 15 mg/kg",
+      "110.0±22.8"
+    ],
+    [
+      "T1/2 (h)",
+      "IV 5 mg/kg",
+      "1.3±1.5",
+      "Oral 15 mg/kg",
+      "1.2±0.1"
+    ],
+    [
+      "Tmax (h)",
+      "IV 5 mg/kg",
+      "0.1",
+      "Oral 15 mg/kg",
+      "0.3"
+    ],
+    [
+      "Cmax (μg/L)",
+      "IV 5 mg/kg",
+      "3845.1±946.2",
+      "Oral 15 mg/kg",
+      "115.0±22.8"
+    ],
+    [
+      "Vss (L/kg)",
+      "IV 5 mg/kg",
+      "1.3±1.2",
+      "Oral 15 mg/kg",
+      "-"
+    ],
+    [
+      "CL (L/h/kg)",
+      "IV 5 mg/kg",
+      "4.4±0.7",
+      "Oral 15 mg/kg",
+      "-"
+    ],
+    [
+      "%F",
+      "IV 5 mg/kg",
+      "-",
+      "Oral 15 mg/kg",
+      "3.2±0.7"
+    ]
+  ],
+  "fulltext_extra": [
+    [
+      "8g",
+      "KINOMEScan Kd (Abl1)",
+      "14 nM",
+      "p15",
+      "2.7 Kinome profiles；KINOMEScan，1 μM 筛选"
+    ],
+    [
+      "8g",
+      "KINOMEScan Kd (FLT3)",
+      "26 nM",
+      "p15",
+      "2.7 Kinome profiles；与酶活 IC50 一致"
+    ],
+    [
+      "8g",
+      "体内 TGI (5 mg/kg, iv)",
+      "44%",
+      "p19",
+      "2.11 K562 异种移植瘤，21 天"
+    ],
+    [
+      "8g",
+      "体内 TGI (10 mg/kg, iv)",
+      "68%",
+      "p19",
+      "2.11 优于紫杉醇 15 mg/kg (TGI 59%)"
+    ],
+    [
+      "Paclitaxel",
+      "体内 TGI (15 mg/kg, ip)",
+      "59%",
+      "p19",
+      "2.11 阳性对照"
+    ],
+    [
+      "S10",
+      "IC50 HCT116 / K562 / MV-4-11",
+      "218.5 / 214.133 / 310.433 nM",
+      "p4",
+      "先导化合物，与表1数据一致"
+    ]
+  ],
+  "word_tables": [
+    {
+      "title": "表1 抗增殖活性（CCK8 法）",
+      "note": "Table 1｜p6–7｜测试对象 K562 / MV-4-11 / HCT116｜IC50 (nM)，NT = 未测试｜化合物 8a–8l 为本发明终产物，其余为原文对照品。",
+      "columns": [
+        "化合物",
+        "化学结构",
+        "SMILES",
+        "分子式",
+        "K562 IC50(nM)",
+        "MV-4-11 IC50(nM)",
+        "HCT116 IC50(nM)",
+        "身份/备注"
+      ],
+      "rows": [
+        {
+          "compound_id": "8a",
+          "smiles": "COC1=C(OC)C(OC)=CC(C2=NNC3=C2C=C(C2=CC=CC(O)=C2)C=N3)=C1",
+          "formula": "C21H19N3O4",
+          "values": [
+            "0.276±0.065",
+            "9.646±1.067",
+            "0.088±0.048"
+          ],
+          "identity": "本发明终产物",
+          "has_structure": true
+        },
+        {
+          "compound_id": "8b",
+          "smiles": "COC1=C(OC)C(OC)=CC(C2=NNC3=C2C=C(C2=CC=C(O)C=C2)C=N3)=C1",
+          "formula": "C21H19N3O4",
+          "values": [
+            "NT",
+            "2782±17.692",
+            "234.500±42.144"
+          ],
+          "identity": "本发明终产物",
+          "has_structure": true
+        },
+        {
+          "compound_id": "8c",
+          "smiles": "COC1=C(OC)C(OC)=CC(C2=NNC3=C2C=C(C2=CC=CC=C2O)C=N3)=C1",
+          "formula": "C21H19N3O4",
+          "values": [
+            "21.317±1.010",
+            "40.605±15.776",
+            "64.790±12.572"
+          ],
+          "identity": "本发明终产物",
+          "has_structure": true
+        },
+        {
+          "compound_id": "8d",
+          "smiles": "COC1=C(OC)C(OC)=CC(C2=NNC3=C2C=C(C2=CN=C(N)C=C2)C=N3)=C1",
+          "formula": "C20H19N5O3",
+          "values": [
+            "0.298±0.036",
+            "30.033±2.455",
+            "40.907±4.268"
+          ],
+          "identity": "本发明终产物",
+          "has_structure": true
+        },
+        {
+          "compound_id": "8e",
+          "smiles": "COC1=C(OC)C(OC)=CC(C2=NNC3=C2C=C(C2=CC(N)=NC=C2)C=N3)=C1",
+          "formula": "C20H19N5O3",
+          "values": [
+            "NT",
+            "468.800±82.300",
+            ">10000"
+          ],
+          "identity": "本发明终产物",
+          "has_structure": true
+        },
+        {
+          "compound_id": "8f",
+          "smiles": "COC1=C(OC)C(OC)=CC(C2=NNC3=C2C=C(C2=CN=CC(N)=C2)C=N3)=C1",
+          "formula": "C20H19N5O3",
+          "values": [
+            "NT",
+            "929.333±111.861",
+            "3674.500±266.579"
+          ],
+          "identity": "本发明终产物",
+          "has_structure": true
+        },
+        {
+          "compound_id": "8g",
+          "smiles": "COC1=C(OC)C(OC)=CC(C2=NNC3=C2C=C(C2=CC(NCCO)=C(C)C=C2)C=N3)=C1",
+          "formula": "C24H26N4O4",
+          "values": [
+            "0.008±0.003",
+            "0.144±0.029",
+            "0.054±0.005"
+          ],
+          "identity": "本发明终产物",
+          "has_structure": true
+        },
+        {
+          "compound_id": "8h",
+          "smiles": "COC1=C(OC)C(OC)=CC(C2=NNC3=C2C=C(C2=CC(N)=C(C)C=C2)C=N3)=C1",
+          "formula": "C22H22N4O3",
+          "values": [
+            "0.222±0.178",
+            "62.950±3.494",
+            "11.655±2.448"
+          ],
+          "identity": "本发明终产物",
+          "has_structure": true
+        },
+        {
+          "compound_id": "8i",
+          "smiles": "COC1=C(OC)C(OC)=CC(C2=NNC3=C2C=C(C2=CC=CC(N)=C2)C=N3)=C1",
+          "formula": "C21H20N4O3",
+          "values": [
+            "0.019±0.005",
+            "18.230±3.384",
+            "1.547±0.051"
+          ],
+          "identity": "本发明终产物",
+          "has_structure": true
+        },
+        {
+          "compound_id": "8j",
+          "smiles": "COC1=C(OC)C(OC)=CC(C2=NNC3=C2C=C(C2=C4C=NNC4=CC=C2)C=N3)=C1",
+          "formula": "C22H19N5O3",
+          "values": [
+            "37.907±15.043",
+            "11.432±4.605",
+            "5.570±1.173"
+          ],
+          "identity": "本发明终产物",
+          "has_structure": true
+        },
+        {
+          "compound_id": "8k",
+          "smiles": "COC1=C(OC)C(OC)=CC(C2=NNC3=C2C=C(C2=CC4=C(C=C2)NN=C4)C=N3)=C1",
+          "formula": "C22H19N5O3",
+          "values": [
+            "30.190±3.916",
+            "73.333±4.704",
+            "37.553±6.660"
+          ],
+          "identity": "本发明终产物",
+          "has_structure": true
+        },
+        {
+          "compound_id": "8l",
+          "smiles": "COC1=C(OC)C(OC)=CC(C2=NNC3=C2C=C(C2=CNC4=CC=CC=C24)C=N3)=C1",
+          "formula": "C23H20N4O3",
+          "values": [
+            "36.713±0.835",
+            "66.567±2.601",
+            "23.143±2.601"
+          ],
+          "identity": "本发明终产物",
+          "has_structure": true
+        },
+        {
+          "compound_id": "S10",
+          "smiles": "",
+          "formula": "",
+          "values": [
+            "214.133±8.203",
+            "310.433±13.319",
+            "218.500±16.200"
+          ],
+          "identity": "对照品（非本发明化合物）",
+          "has_structure": false
+        },
+        {
+          "compound_id": "Paclitaxel (1)",
+          "smiles": "",
+          "formula": "",
+          "values": [
+            "17.200±3.900",
+            "3.400±1.439",
+            "0.896±0.143"
+          ],
+          "identity": "对照品（非本发明化合物）",
+          "has_structure": false
+        },
+        {
+          "compound_id": "Vincristine (2)",
+          "smiles": "",
+          "formula": "",
+          "values": [
+            "17.287±5.096",
+            "1.302±0.319",
+            "48.427±11.491"
+          ],
+          "identity": "对照品（非本发明化合物）",
+          "has_structure": false
+        },
+        {
+          "compound_id": "Phenstatin (5)",
+          "smiles": "",
+          "formula": "",
+          "values": [
+            "33.557±0.645",
+            "12.347±2.752",
+            "18.603±5.700"
+          ],
+          "identity": "对照品（非本发明化合物）",
+          "has_structure": false
+        },
+        {
+          "compound_id": "Imatinib",
+          "smiles": "",
+          "formula": "",
+          "values": [
+            "179.300±8.877",
+            "NT",
+            "NT"
+          ],
+          "identity": "对照品（非本发明化合物）",
+          "has_structure": false
+        },
+        {
+          "compound_id": "Gilteritinib",
+          "smiles": "",
+          "formula": "",
+          "values": [
+            "NT",
+            "1.179±0.196",
+            "NT"
+          ],
+          "identity": "对照品（非本发明化合物）",
+          "has_structure": false
+        }
+      ]
+    },
+    {
+      "title": "表2 抗增殖活性（CCK8 法）",
+      "note": "Table 2｜p9–11｜测试对象 K562 / MV-4-11 / HCT116｜IC50 (nM)，NT = 未测试。",
+      "columns": [
+        "化合物",
+        "化学结构",
+        "SMILES",
+        "分子式",
+        "K562 IC50(nM)",
+        "MV-4-11 IC50(nM)",
+        "HCT116 IC50(nM)",
+        "身份/备注"
+      ],
+      "rows": [
+        {
+          "compound_id": "9a",
+          "smiles": "COC1=C(OC)C(OC)=CC(C2=NNC3=C2C=C(C2=CC(NC(=O)CO)=C(C)C=C2)C=N3)=C1",
+          "formula": "C24H24N4O5",
+          "values": [
+            "17.400±3.056",
+            "54.197±9.475",
+            "10.973±0.720"
+          ],
+          "identity": "本发明终产物",
+          "has_structure": true
+        },
+        {
+          "compound_id": "9b",
+          "smiles": "COC1=C(OC)C(OC)=CC(C2=NNC3=C2C=C(C2=CC(NC(=O)CN)=C(C)C=C2)C=N3)=C1",
+          "formula": "C24H25N5O4",
+          "values": [
+            "70.063±0.434",
+            "1194.333±94.119",
+            "476.150±13.081"
+          ],
+          "identity": "本发明终产物",
+          "has_structure": true
+        },
+        {
+          "compound_id": "9c",
+          "smiles": "COCC(=O)NC1=C(C)C=CC(C2=CC3=C(N=C2)NN=C3C2=CC(OC)=C(OC)C(OC)=C2)=C1",
+          "formula": "C25H26N4O5",
+          "values": [
+            "519.533±151.365",
+            "520.633±76.112",
+            "582.200±82.067"
+          ],
+          "identity": "本发明终产物",
+          "has_structure": true
+        },
+        {
+          "compound_id": "9d",
+          "smiles": "COC1=C(OC)C(OC)=CC(C2=NNC3=C2C=C(C2=CC(NCC(C)O)=C(C)C=C2)C=N3)=C1",
+          "formula": "C25H28N4O4",
+          "values": [
+            "2.876±1.875",
+            "14.763±2.819",
+            "89.953±11.299"
+          ],
+          "identity": "本发明终产物",
+          "has_structure": true
+        },
+        {
+          "compound_id": "9e",
+          "smiles": "COC1=C(OC)C(OC)=CC(C2=NNC3=C2C=C(C2=CC(N(C)CCO)=C(C)C=C2)C=N3)=C1",
+          "formula": "C25H28N4O4",
+          "values": [
+            "1062.200±229.627",
+            "619.200",
+            "253.967±83.931"
+          ],
+          "identity": "本发明终产物",
+          "has_structure": true
+        },
+        {
+          "compound_id": "9f",
+          "smiles": "COC1=C(OC)C(OC)=CC(C2=NNC3=C2C=C(C2=CC(NCCCO)=C(C)C=C2)C=N3)=C1",
+          "formula": "C25H28N4O4",
+          "values": [
+            "20.587±1.070",
+            "118.467±7.553",
+            "10.973±0.720"
+          ],
+          "identity": "本发明终产物",
+          "has_structure": true
+        },
+        {
+          "compound_id": "9g",
+          "smiles": "COC1=C(OC)C(OC)=CC(C2=NNC3=C2C=C(C2=CC(NCCCCO)=C(C)C=C2)C=N3)=C1",
+          "formula": "C26H30N4O4",
+          "values": [
+            "100.570±5.029",
+            "76.325±1.054",
+            "53.960±2.546"
+          ],
+          "identity": "本发明终产物",
+          "has_structure": true
+        },
+        {
+          "compound_id": "9h",
+          "smiles": "COC1=C(OC)C(OC)=CC(C2=NNC3=C2C=C(C2=CC(NCCN(C)C)=C(C)C=C2)C=N3)=C1",
+          "formula": "C26H31N5O3",
+          "values": [
+            "69.387±35.870",
+            "1051±30.806",
+            "186.567±16.581"
+          ],
+          "identity": "本发明终产物",
+          "has_structure": true
+        },
+        {
+          "compound_id": "9i",
+          "smiles": "CCN(CC)CCNC1=C(C)C=CC(C2=CC3=C(N=C2)NN=C3C2=CC(OC)=C(OC)C(OC)=C2)=C1",
+          "formula": "C28H35N5O3",
+          "values": [
+            "712.700±30.472",
+            "28.333±5.006",
+            "NT"
+          ],
+          "identity": "本发明终产物",
+          "has_structure": true
+        },
+        {
+          "compound_id": "9j",
+          "smiles": "COC1=C(OC)C(OC)=CC(C2=NNC3=C2C=C(C2=CC(NCCN4CCCC4)=C(C)C=C2)C=N3)=C1",
+          "formula": "C28H33N5O3",
+          "values": [
+            "817.967±90.152",
+            "NT",
+            "613.800±23.759"
+          ],
+          "identity": "本发明终产物",
+          "has_structure": true
+        },
+        {
+          "compound_id": "9k",
+          "smiles": "COC1=C(OC)C(OC)=CC(C2=NNC3=C2C=C(C2=CC(N4CCOCC4)=CC=C2)C=N3)=C1",
+          "formula": "C25H26N4O4",
+          "values": [
+            "NT",
+            "NT",
+            "3170"
+          ],
+          "identity": "本发明终产物",
+          "has_structure": true
+        },
+        {
+          "compound_id": "9l",
+          "smiles": "CNC1=C(C)C=CC(C2=CC3=C(N=C2)NN=C3C2=CC(OC)=C(OC)C(OC)=C2)=C1",
+          "formula": "C23H24N4O3",
+          "values": [
+            "220.800±9.842",
+            "397.300±18.856",
+            "72.075±0.219"
+          ],
+          "identity": "本发明终产物",
+          "has_structure": true
+        },
+        {
+          "compound_id": "9m",
+          "smiles": "COC1=C(OC)C(OC)=CC(C2=NNC3=C2C=C(C2=CC(OCCO)=C(C)C=C2)C=N3)=C1",
+          "formula": "C24H25N3O5",
+          "values": [
+            "295.833±15.273",
+            "500.233±95.465",
+            "74.493±11.302"
+          ],
+          "identity": "本发明终产物",
+          "has_structure": true
+        },
+        {
+          "compound_id": "9n",
+          "smiles": "COC1=C(OC)C(OC)=CC(C2=NNC3=C2C=C(C2=CC(NCCO)=C(F)C=C2)C=N3)=C1",
+          "formula": "C23H23FN4O4",
+          "values": [
+            "27.010±1.083",
+            "71.207±5.381",
+            "2.426±0.422"
+          ],
+          "identity": "本发明终产物",
+          "has_structure": true
+        },
+        {
+          "compound_id": "9o",
+          "smiles": "COC1=C(OC)C(OC)=CC(C2=NNC3=C2C=C(C2=CC(N)=C(F)C=C2)C=N3)=C1",
+          "formula": "C21H19FN4O3",
+          "values": [
+            "303.400±8.300",
+            "40.037±1.027",
+            "11.073±0.645"
+          ],
+          "identity": "本发明终产物",
+          "has_structure": true
+        },
+        {
+          "compound_id": "9p",
+          "smiles": "COC1=C(OC)C(OC)=CC(C2=NNC3=C2C=C(C2=CN=CC(NCCO)=C2)C=N3)=C1",
+          "formula": "C22H23N5O4",
+          "values": [
+            "NT",
+            "NT",
+            ">10000"
+          ],
+          "identity": "本发明终产物",
+          "has_structure": true
+        },
+        {
+          "compound_id": "9q",
+          "smiles": "COC1=C(OC)C(OC)=CC(C2=NNC3=C2C=C(C2=CCNCC2)C=N3)=C1",
+          "formula": "C20H22N4O3",
+          "values": [
+            "NT",
+            "NT",
+            ">10000"
+          ],
+          "identity": "本发明终产物",
+          "has_structure": true
+        },
+        {
+          "compound_id": "9r",
+          "smiles": "COC1=C(OC)C(OC)=CC(C2=NNC3=C2C=C(C2=CNN=C2C)C=N3)=C1",
+          "formula": "C19H19N5O3",
+          "values": [
+            "NT",
+            "NT",
+            "3044"
+          ],
+          "identity": "本发明终产物",
+          "has_structure": true
+        },
+        {
+          "compound_id": "9s",
+          "smiles": "COC1=C(OC)C(OC)=CC(C2=NNC3=C2C=C(C2=CON=C2)C=N3)=C1",
+          "formula": "C18H16N4O4",
+          "values": [
+            "NT",
+            "NT",
+            ">10000"
+          ],
+          "identity": "本发明终产物",
+          "has_structure": true
+        },
+        {
+          "compound_id": "9t",
+          "smiles": "COC1=C(OC)C=C(C2=NNC3=C2C=C(C2=CC(NCCO)=C(C)C=C2)C=N3)C=C1",
+          "formula": "C23H24N4O3",
+          "values": [
+            "905.800±60.900",
+            "461.900±11.437",
+            "36.690±26.729"
+          ],
+          "identity": "本发明终产物",
+          "has_structure": true
+        },
+        {
+          "compound_id": "9u",
+          "smiles": "COC1=CC=C(C2=NNC3=C2C=C(C2=CC(NCCO)=C(C)C=C2)C=N3)C=C1",
+          "formula": "C22H22N4O2",
+          "values": [
+            "NT",
+            "NT",
+            ">10000"
+          ],
+          "identity": "本发明终产物",
+          "has_structure": true
+        },
+        {
+          "compound_id": "9v",
+          "smiles": "COC1=CC(OC)=CC(C2=NNC3=C2C=C(C2=CC=CC(O)=C2)C=N3)=C1",
+          "formula": "C20H17N3O3",
+          "values": [
+            "NT",
+            "NT",
+            "698.200±11.300"
+          ],
+          "identity": "本发明终产物",
+          "has_structure": true
+        },
+        {
+          "compound_id": "9w",
+          "smiles": "COC1=C(OC)C(OC)=CC(C2=NNC3=C2N=C(C2=CC=CC(O)=C2)C=N3)=C1",
+          "formula": "C20H18N4O4",
+          "values": [
+            "NT",
+            "255.900±39.739",
+            "723.950±12.940"
+          ],
+          "identity": "本发明终产物",
+          "has_structure": true
+        },
+        {
+          "compound_id": "9x",
+          "smiles": "COC1=C(OC)C(OC)=CC(C2=NNC3=C2N=C(C2=CC(NCCO)=C(C)C=C2)C=N3)=C1",
+          "formula": "C23H25N5O4",
+          "values": [
+            "53.910±1.612",
+            "70.245±1.308",
+            "18.375±0.771"
+          ],
+          "identity": "本发明终产物",
+          "has_structure": true
+        }
+      ]
+    },
+    {
+      "title": "表3 FLT3 野生型/突变型选择性与抗增殖活性",
+      "note": "Table 3｜p11–12｜THP-1 (FLT3 WT) / MV-4-11 (FLT3-ITD)｜IC50 (nM)，选择性倍数 = THP-1 IC50 / MV-4-11 IC50。",
+      "columns": [
+        "化合物",
+        "化学结构",
+        "SMILES",
+        "分子式",
+        "THP-1 IC50(nM)",
+        "MV-4-11 IC50(nM)",
+        "选择性倍数",
+        "身份/备注"
+      ],
+      "rows": [
+        {
+          "compound_id": "8a",
+          "smiles": "COC1=C(OC)C(OC)=CC(C2=NNC3=C2C=C(C2=CC=CC(O)=C2)C=N3)=C1",
+          "formula": "C21H19N3O4",
+          "values": [
+            "115.267±8.550",
+            "9.646±1.067",
+            "11.9"
+          ],
+          "identity": "本发明终产物",
+          "has_structure": true
+        },
+        {
+          "compound_id": "8d",
+          "smiles": "COC1=C(OC)C(OC)=CC(C2=NNC3=C2C=C(C2=CN=C(N)C=C2)C=N3)=C1",
+          "formula": "C20H19N5O3",
+          "values": [
+            "92.070±14.059",
+            "30.033±2.455",
+            "3.1"
+          ],
+          "identity": "本发明终产物",
+          "has_structure": true
+        },
+        {
+          "compound_id": "8g",
+          "smiles": "COC1=C(OC)C(OC)=CC(C2=NNC3=C2C=C(C2=CC(NCCO)=C(C)C=C2)C=N3)=C1",
+          "formula": "C24H26N4O4",
+          "values": [
+            "77.953±1.606",
+            "0.144±0.029",
+            "541.3"
+          ],
+          "identity": "本发明终产物",
+          "has_structure": true
+        },
+        {
+          "compound_id": "8h",
+          "smiles": "COC1=C(OC)C(OC)=CC(C2=NNC3=C2C=C(C2=CC(N)=C(C)C=C2)C=N3)=C1",
+          "formula": "C22H22N4O3",
+          "values": [
+            "287.033±12.266",
+            "62.950±3.494",
+            "4.6"
+          ],
+          "identity": "本发明终产物",
+          "has_structure": true
+        },
+        {
+          "compound_id": "8i",
+          "smiles": "COC1=C(OC)C(OC)=CC(C2=NNC3=C2C=C(C2=CC=CC(N)=C2)C=N3)=C1",
+          "formula": "C21H20N4O3",
+          "values": [
+            "30.797±1.965",
+            "18.230±3.384",
+            "1.7"
+          ],
+          "identity": "本发明终产物",
+          "has_structure": true
+        },
+        {
+          "compound_id": "8j",
+          "smiles": "COC1=C(OC)C(OC)=CC(C2=NNC3=C2C=C(C2=C4C=NNC4=CC=C2)C=N3)=C1",
+          "formula": "C22H19N5O3",
+          "values": [
+            "192.533±17.397",
+            "11.432±4.605",
+            "16.8"
+          ],
+          "identity": "本发明终产物",
+          "has_structure": true
+        },
+        {
+          "compound_id": "8k",
+          "smiles": "COC1=C(OC)C(OC)=CC(C2=NNC3=C2C=C(C2=CC4=C(C=C2)NN=C4)C=N3)=C1",
+          "formula": "C22H19N5O3",
+          "values": [
+            "68.167±11.339",
+            "73.333±4.704",
+            "0.9"
+          ],
+          "identity": "本发明终产物",
+          "has_structure": true
+        },
+        {
+          "compound_id": "9d",
+          "smiles": "COC1=C(OC)C(OC)=CC(C2=NNC3=C2C=C(C2=CC(NCC(C)O)=C(C)C=C2)C=N3)=C1",
+          "formula": "C25H28N4O4",
+          "values": [
+            "293.867±11.652",
+            "14.763±2.819",
+            "19.9"
+          ],
+          "identity": "本发明终产物",
+          "has_structure": true
+        },
+        {
+          "compound_id": "Paclitaxel (1)",
+          "smiles": "",
+          "formula": "",
+          "values": [
+            "<1.5",
+            "3.400±1.439",
+            "-"
+          ],
+          "identity": "对照品（非本发明化合物）",
+          "has_structure": false
+        }
+      ]
+    },
+    {
+      "title": "表4 激酶抑制与微管聚合抑制活性",
+      "note": "Table 4｜p13｜Abl1 / FLT3 酶活 IC50 (nM)；TPI (μM) 为微管聚合抑制；\"17.8% (1 μM)\" 为原文抑制率标注。",
+      "columns": [
+        "化合物",
+        "化学结构",
+        "SMILES",
+        "分子式",
+        "Abl1 IC50(nM)",
+        "FLT3 IC50(nM)",
+        "TPI(μM)",
+        "身份/备注"
+      ],
+      "rows": [
+        {
+          "compound_id": "8a",
+          "smiles": "COC1=C(OC)C(OC)=CC(C2=NNC3=C2C=C(C2=CC=CC(O)=C2)C=N3)=C1",
+          "formula": "C21H19N3O4",
+          "values": [
+            "24.5±4.0",
+            "22.4±12.6",
+            "3.43"
+          ],
+          "identity": "本发明终产物",
+          "has_structure": true
+        },
+        {
+          "compound_id": "8d",
+          "smiles": "COC1=C(OC)C(OC)=CC(C2=NNC3=C2C=C(C2=CN=C(N)C=C2)C=N3)=C1",
+          "formula": "C20H19N5O3",
+          "values": [
+            "38.3±2.8",
+            "23.6±5.7",
+            "2.16±0.32"
+          ],
+          "identity": "本发明终产物",
+          "has_structure": true
+        },
+        {
+          "compound_id": "8g",
+          "smiles": "COC1=C(OC)C(OC)=CC(C2=NNC3=C2C=C(C2=CC(NCCO)=C(C)C=C2)C=N3)=C1",
+          "formula": "C24H26N4O4",
+          "values": [
+            "88.1±2.7",
+            "11.6±4.1",
+            "1.94±0.22"
+          ],
+          "identity": "本发明终产物",
+          "has_structure": true
+        },
+        {
+          "compound_id": "8h",
+          "smiles": "COC1=C(OC)C(OC)=CC(C2=NNC3=C2C=C(C2=CC(N)=C(C)C=C2)C=N3)=C1",
+          "formula": "C22H22N4O3",
+          "values": [
+            "226.8±14.1",
+            "11.7±6.3",
+            "4.68±0.19"
+          ],
+          "identity": "本发明终产物",
+          "has_structure": true
+        },
+        {
+          "compound_id": "8i",
+          "smiles": "COC1=C(OC)C(OC)=CC(C2=NNC3=C2C=C(C2=CC=CC(N)=C2)C=N3)=C1",
+          "formula": "C21H20N4O3",
+          "values": [
+            "71.4±10.6",
+            "6.6±3.7",
+            "1.82"
+          ],
+          "identity": "本发明终产物",
+          "has_structure": true
+        },
+        {
+          "compound_id": "8j",
+          "smiles": "COC1=C(OC)C(OC)=CC(C2=NNC3=C2C=C(C2=C4C=NNC4=CC=C2)C=N3)=C1",
+          "formula": "C22H19N5O3",
+          "values": [
+            "122.1±6.6",
+            "12.0±0.5",
+            "5.00"
+          ],
+          "identity": "本发明终产物",
+          "has_structure": true
+        },
+        {
+          "compound_id": "8k",
+          "smiles": "COC1=C(OC)C(OC)=CC(C2=NNC3=C2C=C(C2=CC4=C(C=C2)NN=C4)C=N3)=C1",
+          "formula": "C22H19N5O3",
+          "values": [
+            "17.8% (1 μM)",
+            "9.9±6.5",
+            "-"
+          ],
+          "identity": "本发明终产物",
+          "has_structure": true
+        },
+        {
+          "compound_id": "Phenstatin (5)",
+          "smiles": "",
+          "formula": "",
+          "values": [
+            "-",
+            "-",
+            "1.03±0.17"
+          ],
+          "identity": "对照品（非本发明化合物）",
+          "has_structure": false
+        }
+      ]
+    },
+    {
+      "title": "表5 化合物 8g 的广谱抗增殖活性",
+      "note": "Table 5｜p14｜CCK8 法｜IC50 (nM)｜8g 对 10 株细胞系；A549/TAX、K562/ADR 为多药耐药株，MIHA 为正常肝细胞。",
+      "columns": [
+        "化合物",
+        "化学结构",
+        "SMILES",
+        "分子式",
+        "细胞系",
+        "IC50(nM)",
+        "身份/备注"
+      ],
+      "rows": [
+        {
+          "compound_id": "8g",
+          "smiles": "COC1=C(OC)C(OC)=CC(C2=NNC3=C2C=C(C2=CC(NCCO)=C(C)C=C2)C=N3)=C1",
+          "formula": "C24H26N4O4",
+          "values": [
+            "HT-29",
+            "7.985±3.075"
+          ],
+          "identity": "肿瘤细胞系",
+          "has_structure": true
+        },
+        {
+          "compound_id": "8g",
+          "smiles": "COC1=C(OC)C(OC)=CC(C2=NNC3=C2C=C(C2=CC(NCCO)=C(C)C=C2)C=N3)=C1",
+          "formula": "C24H26N4O4",
+          "values": [
+            "MOLT-4",
+            "6.794±1.747"
+          ],
+          "identity": "肿瘤细胞系",
+          "has_structure": true
+        },
+        {
+          "compound_id": "8g",
+          "smiles": "COC1=C(OC)C(OC)=CC(C2=NNC3=C2C=C(C2=CC(NCCO)=C(C)C=C2)C=N3)=C1",
+          "formula": "C24H26N4O4",
+          "values": [
+            "A549",
+            "0.169±0.141"
+          ],
+          "identity": "肿瘤细胞系",
+          "has_structure": true
+        },
+        {
+          "compound_id": "8g",
+          "smiles": "COC1=C(OC)C(OC)=CC(C2=NNC3=C2C=C(C2=CC(NCCO)=C(C)C=C2)C=N3)=C1",
+          "formula": "C24H26N4O4",
+          "values": [
+            "MCF7",
+            "123.777±68.808"
+          ],
+          "identity": "肿瘤细胞系",
+          "has_structure": true
+        },
+        {
+          "compound_id": "8g",
+          "smiles": "COC1=C(OC)C(OC)=CC(C2=NNC3=C2C=C(C2=CC(NCCO)=C(C)C=C2)C=N3)=C1",
+          "formula": "C24H26N4O4",
+          "values": [
+            "MDA-MB-231",
+            "25.137±5.625"
+          ],
+          "identity": "肿瘤细胞系",
+          "has_structure": true
+        },
+        {
+          "compound_id": "8g",
+          "smiles": "COC1=C(OC)C(OC)=CC(C2=NNC3=C2C=C(C2=CC(NCCO)=C(C)C=C2)C=N3)=C1",
+          "formula": "C24H26N4O4",
+          "values": [
+            "PLC8024",
+            "21.553±14.907"
+          ],
+          "identity": "肿瘤细胞系",
+          "has_structure": true
+        },
+        {
+          "compound_id": "8g",
+          "smiles": "COC1=C(OC)C(OC)=CC(C2=NNC3=C2C=C(C2=CC(NCCO)=C(C)C=C2)C=N3)=C1",
+          "formula": "C24H26N4O4",
+          "values": [
+            "PANC-1",
+            "224.867±74.313"
+          ],
+          "identity": "肿瘤细胞系",
+          "has_structure": true
+        },
+        {
+          "compound_id": "8g",
+          "smiles": "COC1=C(OC)C(OC)=CC(C2=NNC3=C2C=C(C2=CC(NCCO)=C(C)C=C2)C=N3)=C1",
+          "formula": "C24H26N4O4",
+          "values": [
+            "MIHA",
+            ">10000"
+          ],
+          "identity": "正常肝细胞",
+          "has_structure": true
+        },
+        {
+          "compound_id": "8g",
+          "smiles": "COC1=C(OC)C(OC)=CC(C2=NNC3=C2C=C(C2=CC(NCCO)=C(C)C=C2)C=N3)=C1",
+          "formula": "C24H26N4O4",
+          "values": [
+            "A549/TAX",
+            "168±32"
+          ],
+          "identity": "多药耐药株",
+          "has_structure": true
+        },
+        {
+          "compound_id": "8g",
+          "smiles": "COC1=C(OC)C(OC)=CC(C2=NNC3=C2C=C(C2=CC(NCCO)=C(C)C=C2)C=N3)=C1",
+          "formula": "C24H26N4O4",
+          "values": [
+            "K562/ADR",
+            "693±136"
+          ],
+          "identity": "多药耐药株",
+          "has_structure": true
+        }
+      ]
+    },
+    {
+      "title": "表6 化合物 8g 的药代动力学参数",
+      "note": "Table 6｜p18–19｜LC-MS/MS｜IV 5 mg/kg 与 Oral 15 mg/kg；本表为药代参数（非活性数据），按原文献表格呈现方式保留。",
+      "columns": [
+        "化合物",
+        "化学结构",
+        "SMILES",
+        "分子式",
+        "参数",
+        "IV (5 mg/kg)",
+        "Oral (15 mg/kg)",
+        "身份/备注"
+      ],
+      "rows": [
+        {
+          "compound_id": "8g",
+          "smiles": "COC1=C(OC)C(OC)=CC(C2=NNC3=C2C=C(C2=CC(NCCO)=C(C)C=C2)C=N3)=C1",
+          "formula": "C24H26N4O4",
+          "values": [
+            "AUC(0-t) (μg/L·h)",
+            "1147.8±216.1",
+            "110.0±22.8"
+          ],
+          "identity": "药代参数（非活性数据）",
+          "has_structure": true
+        },
+        {
+          "compound_id": "8g",
+          "smiles": "COC1=C(OC)C(OC)=CC(C2=NNC3=C2C=C(C2=CC(NCCO)=C(C)C=C2)C=N3)=C1",
+          "formula": "C24H26N4O4",
+          "values": [
+            "T1/2 (h)",
+            "1.3±1.5",
+            "1.2±0.1"
+          ],
+          "identity": "药代参数（非活性数据）",
+          "has_structure": true
+        },
+        {
+          "compound_id": "8g",
+          "smiles": "COC1=C(OC)C(OC)=CC(C2=NNC3=C2C=C(C2=CC(NCCO)=C(C)C=C2)C=N3)=C1",
+          "formula": "C24H26N4O4",
+          "values": [
+            "Tmax (h)",
+            "0.1",
+            "0.3"
+          ],
+          "identity": "药代参数（非活性数据）",
+          "has_structure": true
+        },
+        {
+          "compound_id": "8g",
+          "smiles": "COC1=C(OC)C(OC)=CC(C2=NNC3=C2C=C(C2=CC(NCCO)=C(C)C=C2)C=N3)=C1",
+          "formula": "C24H26N4O4",
+          "values": [
+            "Cmax (μg/L)",
+            "3845.1±946.2",
+            "115.0±22.8"
+          ],
+          "identity": "药代参数（非活性数据）",
+          "has_structure": true
+        },
+        {
+          "compound_id": "8g",
+          "smiles": "COC1=C(OC)C(OC)=CC(C2=NNC3=C2C=C(C2=CC(NCCO)=C(C)C=C2)C=N3)=C1",
+          "formula": "C24H26N4O4",
+          "values": [
+            "Vss (L/kg)",
+            "1.3±1.2",
+            "-"
+          ],
+          "identity": "药代参数（非活性数据）",
+          "has_structure": true
+        },
+        {
+          "compound_id": "8g",
+          "smiles": "COC1=C(OC)C(OC)=CC(C2=NNC3=C2C=C(C2=CC(NCCO)=C(C)C=C2)C=N3)=C1",
+          "formula": "C24H26N4O4",
+          "values": [
+            "CL (L/h/kg)",
+            "4.4±0.7",
+            "-"
+          ],
+          "identity": "药代参数（非活性数据）",
+          "has_structure": true
+        },
+        {
+          "compound_id": "8g",
+          "smiles": "COC1=C(OC)C(OC)=CC(C2=NNC3=C2C=C(C2=CC(NCCO)=C(C)C=C2)C=N3)=C1",
+          "formula": "C24H26N4O4",
+          "values": [
+            "%F",
+            "-",
+            "3.2±0.7"
+          ],
+          "identity": "药代参数（非活性数据）",
+          "has_structure": true
+        }
+      ]
+    }
+  ]
+}

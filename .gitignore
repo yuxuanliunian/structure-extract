@@ -1,0 +1,24 @@
+# Python 缓存
+__pycache__/
+*.py[cod]
+
+# 网页版工作台（仅本地保留，不上传）
+server.py
+启动工作台.bat
+assets/web/
+_web_jobs/
+dist/
+*.html
+
+# 运行产物与临时文件
+_交付/
+output/
+*.zip
+*.tmp
+.DS_Store
+Thumbs.db
+
+# 敏感文件
+.env
+*.key
+*.pem
